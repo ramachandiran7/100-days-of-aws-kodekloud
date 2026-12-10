@@ -1,6 +1,6 @@
 # 50 Days of AWS Cloud Architecture
 
-**Engineer:** [Your Name] | **Status:** In Progress | **Target Position:** Cloud Architect / DevOps Specialist
+**Engineer:** Ramachandiran S | **Status:** In Progress | **Target Position:** Cloud Architect / DevOps Specialist
 
 > **Daily update:** Complete the task, update its status, and add the matching screenshot in `screenshots/`.
 
@@ -10,10 +10,10 @@
 
 | Domain | Core Focus Areas | Target Range | Status |
 | :--- | :--- | :--- | :--- |
-| **01** | Compute & Storage Foundations | Days 01 - 15 | 🔄 In Progress (Day 1 Done) |
-| **02** | Identity & Access Management (IAM) | Days 16 - 20 | ⏳ Pending |
-| **03** | Advanced Networking & VPC Security | Days 21 - 30 | ⏳ Pending |
-| **04** | Managed Database Architectures | Days 31 - 32 | ⏳ Pending |
+| **01** | Compute & Storage Foundations | Days 01 - 15 | ✅ Done |
+| **02** | Identity & Access Management (IAM) | Days 16 - 20 |  ✅ Done  |
+| **03** | Advanced Networking & VPC Security | Days 21 - 30 |  ✅ Done  |
+| **04** | Managed Database Architectures | Days 31 - 32 | ⏳ Pending  |
 | **05** | Serverless & Container Solutions | Days 33 - 39 | ⏳ Pending |
 | **06** | High Availability & Infrastructure Automation | Days 40 - 50 | ⏳ Pending |
 
